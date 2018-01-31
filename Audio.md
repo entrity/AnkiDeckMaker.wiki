@@ -1,0 +1,1 @@
+Automatically download the desired mp3s from Google Translate. The functions are contained in `google_translate_functions.sh`, and their use is demonstrated in `add_chinese_cards.sh`
